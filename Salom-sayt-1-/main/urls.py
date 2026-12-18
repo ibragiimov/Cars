@@ -10,5 +10,4 @@ urlpatterns = [
     path('test', test),
     path('about', about),
     path('cars', cars),
-
 ]
